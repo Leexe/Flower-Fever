@@ -1,0 +1,222 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1090126290966030558
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6915641781825475148}
+  - component: {fileID: 6910413986492347666}
+  m_Layer: 0
+  m_Name: Audio Manager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6915641781825475148
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1090126290966030558}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4575899251400000024}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6910413986492347666
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1090126290966030558}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 48dda13475a360d4e9f632cdc98225f5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Banks:
+  - Master
+  - Music
+  - SFX
+  - Master.strings
+--- !u!1 &8571739696781795254
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4575899251400000024}
+  - component: {fileID: 3348294811651933363}
+  m_Layer: 0
+  m_Name: FMOD Events
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4575899251400000024
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8571739696781795254}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6915641781825475148}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3348294811651933363
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8571739696781795254}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39242ef34c51f6a45a7663c8d4c27282, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  <Menu_Track>k__BackingField:
+    Guid:
+      Data1: -1691548941
+      Data2: 1225321485
+      Data3: -2114198354
+      Data4: -1832090773
+    Path: event:/Music/Menu
+  <Sunflower_Track>k__BackingField:
+    Guid:
+      Data1: -1145201243
+      Data2: 1250149084
+      Data3: -602333824
+      Data4: -1361495495
+    Path: event:/Music/Sunflower
+  <Lavender_Track>k__BackingField:
+    Guid:
+      Data1: -2103741215
+      Data2: 1205014596
+      Data3: 1730747308
+      Data4: -339178841
+    Path: event:/Music/Lavender
+  <Rose_Track>k__BackingField:
+    Guid:
+      Data1: 1339115953
+      Data2: 1232560908
+      Data3: -1243223388
+      Data4: 1437167861
+    Path: event:/Music/Rose
+  <Metronome_sfx>k__BackingField:
+    Guid:
+      Data1: 691128505
+      Data2: 1131954783
+      Data3: -871946874
+      Data4: -838683707
+    Path: event:/SFX/metronome sound
+  <DropletCatch_sfx>k__BackingField:
+    Guid:
+      Data1: 858402
+      Data2: 1109611188
+      Data3: -1284334445
+      Data4: 82972093
+    Path: event:/SFX/Level Sounds/Droplet Catch
+  <DropletFall_sfx>k__BackingField:
+    Guid:
+      Data1: 630962978
+      Data2: 1092462947
+      Data3: 2008458373
+      Data4: 514366515
+    Path: event:/SFX/Level Sounds/Droplet Fall
+  <DropletMiss_sfx>k__BackingField:
+    Guid:
+      Data1: -1114622811
+      Data2: 1073969402
+      Data3: -450435960
+      Data4: -580544289
+    Path: event:/SFX/Level Sounds/Droplet Miss
+  <FlyHurt_sfx>k__BackingField:
+    Guid:
+      Data1: 568756172
+      Data2: 1146762004
+      Data3: -2072702818
+      Data4: 1375629270
+    Path: event:/SFX/Level Sounds/Fly Hurt
+  <Lose_sfx>k__BackingField:
+    Guid:
+      Data1: 1126532176
+      Data2: 1293439546
+      Data3: 2086505890
+      Data4: -1836697925
+    Path: event:/SFX/Level Sounds/Lose
+  <Pause_sfx>k__BackingField:
+    Guid:
+      Data1: -1230647880
+      Data2: 1080721057
+      Data3: 1976841394
+      Data4: 1526224514
+    Path: event:/SFX/Level Sounds/Pause
+  <Unpause_sfx>k__BackingField:
+    Guid:
+      Data1: -1188542963
+      Data2: 1290263110
+      Data3: 5037229
+      Data4: 602254300
+    Path: event:/SFX/Level Sounds/Unpause
+  <Win_sfx>k__BackingField:
+    Guid:
+      Data1: -1956702753
+      Data2: 1101525097
+      Data3: 1907382671
+      Data4: -1431597172
+    Path: event:/SFX/Level Sounds/Win
+  <Click_sfx>k__BackingField:
+    Guid:
+      Data1: -702175681
+      Data2: 1152714907
+      Data3: 1822933153
+      Data4: 1671681727
+    Path: event:/SFX/Menu Sounds/Click
+  <LavenderTransition_sfx>k__BackingField:
+    Guid:
+      Data1: 932167117
+      Data2: 1158004723
+      Data3: -1866440289
+      Data4: -1283034447
+    Path: event:/SFX/Menu Sounds/Lavender Level Start
+  <RoseTransition_sfx>k__BackingField:
+    Guid:
+      Data1: 671264149
+      Data2: 1254684377
+      Data3: 1785210295
+      Data4: 322212485
+    Path: event:/SFX/Menu Sounds/Rose Level Start
+  <SunflowerTransition_sfx>k__BackingField:
+    Guid:
+      Data1: -1413205419
+      Data2: 1165736885
+      Data3: 674083252
+      Data4: 338113033
+    Path: event:/SFX/Menu Sounds/Sunflower Level Start
+  <ScribbleTransition_sfx>k__BackingField:
+    Guid:
+      Data1: -1668884473
+      Data2: 1290500451
+      Data3: 983126194
+      Data4: -739777737
+    Path: event:/SFX/Menu Sounds/Scribble Transition

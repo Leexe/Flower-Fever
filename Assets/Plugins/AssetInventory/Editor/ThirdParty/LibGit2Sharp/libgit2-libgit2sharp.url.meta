@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 26075195350ef4a3da9edfd9acbdd444
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308224
+  packageName: Asset Inventory 3
+  packageVersion: 3.4.0
+  assetPath: Assets/Plugins/AssetInventory/Editor/ThirdParty/LibGit2Sharp/libgit2-libgit2sharp.url
+  uploadId: 794990

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{fc00a2ea-3baf-4c68-b647-5dc1ae1d202f}">
+		<property name="assetPath">
+			<value>Rose Phase 1.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>1.003469387755102</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{94b8c700-a328-4847-812b-910d9d07f6ae}</destination>
+		</relationship>
+	</object>
+</objects>

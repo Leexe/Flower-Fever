@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{75bdb757-14aa-4007-be72-67883b50b3cf}">
+		<property name="assetPath">
+			<value>Lavender (0%).wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>148.58902494331065</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{94b8c700-a328-4847-812b-910d9d07f6ae}</destination>
+		</relationship>
+	</object>
+</objects>

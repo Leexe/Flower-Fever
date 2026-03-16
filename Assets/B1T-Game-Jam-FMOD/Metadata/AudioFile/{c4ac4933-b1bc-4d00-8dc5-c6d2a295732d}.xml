@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{c4ac4933-b1bc-4d00-8dc5-c6d2a295732d}">
+		<property name="assetPath">
+			<value>Sunflower (75%).wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>42.673605442176871</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{94b8c700-a328-4847-812b-910d9d07f6ae}</destination>
+		</relationship>
+	</object>
+</objects>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{a055f13c-90d5-4ba5-8b5d-8fd938f25561}">
+		<property name="name">
+			<value>progress</value>
+		</property>
+		<relationship name="folder">
+			<destination>{136d81b4-7557-4c4e-b915-d9c7334b5eb7}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{2db4e997-9751-48a7-8c4f-7f372db63177}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{2db4e997-9751-48a7-8c4f-7f372db63177}">
+		<property name="isGlobal">
+			<value>true</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<property name="isExposedRecursively">
+			<value>false</value>
+		</property>
+	</object>
+</objects>

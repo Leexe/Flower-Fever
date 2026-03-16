@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{a8d74c12-15dd-427e-9f99-20794c30a1c1}">
+		<property name="assetPath">
+			<value>Unpause.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>1.6201814058956916</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{94b8c700-a328-4847-812b-910d9d07f6ae}</destination>
+		</relationship>
+	</object>
+</objects>
